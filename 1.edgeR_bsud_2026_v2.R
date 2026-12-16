@@ -170,7 +170,7 @@ rm(common_dispersion)
 
 #### DE of Bsud genes 8 hours ####
 
-# 9) differential expression for comparing across 8 hours for all 23598/23614 genes:
+# 9) differential expression for comparing across 8 hours for all 23598/23617 genes:
 # make folder for DE_tables
 if (!dir.exists("PW_DE_tables")) {
   dir.create("PW_DE_tables")
@@ -181,13 +181,13 @@ if (!dir.exists("PW_DE_tables")) {
 # Control 8 (C8) vs Kenya 8 (K8)
 C8vsK8 <- makeContrasts(C8-K8, levels=design_matrix)
 C8vsK8_Test <- glmQLFTest(fit, contrast=C8vsK8) # The contrast argument in this case requests a statistical test of the null hypothesis that C8-K8 is equal to zero.
-topTags(C8vsK8_Test, 23614)-> C8vsK8_2024_11_11
+topTags(C8vsK8_Test, 23617)-> C8vsK8_2024_11_11
 write.table(C8vsK8_2024_11_11, file="PW_DE_tables/Results_C8vsK8_2024_11_11_test.tab", sep = "\t", col.names = NA)
 
 # Control 8 (C8) vs NMRI 8 (N8)
 C8vsN8 <- makeContrasts(C8-N8, levels=design_matrix)
 C8vsN8_Test <- glmQLFTest(fit, contrast=C8vsN8)
-topTags(C8vsN8_Test,23614)-> C8vsN8_2024_11_11
+topTags(C8vsN8_Test,23617)-> C8vsN8_2024_11_11
 write.table(C8vsN8_2024_11_11, file="PW_DE_tables/Results_C8vsN8_2024_11_11_test.tab", sep = "\t", col.names = NA)
 
 # Summary and results for less stringent FDR <5% (matching Lu et al. 2022)
@@ -219,13 +219,13 @@ dev.off()
 
 # Merge FDR 0.1% (p<0.001) test results for those with significantly up and down regulated genes
 
-tempmatrix1 <- topTags(C8vsK8_Test, p.value = 0.001,23614)$table
+tempmatrix1 <- topTags(C8vsK8_Test, p.value = 0.001,23617)$table
 tempmatrix1 <- cbind(geneID = rownames(tempmatrix1), tempmatrix1)
 new_column_names <- colnames(tempmatrix1)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C8vsK8")
 colnames(tempmatrix1) <- new_column_names
 
-tempmatrix2 <- topTags(C8vsN8_Test, p.value = 0.001,23614)$table
+tempmatrix2 <- topTags(C8vsN8_Test, p.value = 0.001,23617)$table
 tempmatrix2 <- cbind(geneID = rownames(tempmatrix2), tempmatrix2)
 # Change column names
 new_column_names <- colnames(tempmatrix2)
@@ -237,13 +237,13 @@ colnames(tempmatrix2) <- new_column_names
 result_C8N8K8_p0.001 <- full_join(as.data.frame(tempmatrix1), as.data.frame(tempmatrix2), by = 'geneID')
 
 # Merge FDR 5% (p<0.05) test results for those with significantly up and down regulated genes
-tempmatrix1 <- topTags(C8vsK8_Test, p.value = 0.05,23614)$table
+tempmatrix1 <- topTags(C8vsK8_Test, p.value = 0.05,23617)$table
 tempmatrix1 <- cbind(geneID = rownames(tempmatrix1), tempmatrix1)
 new_column_names <- colnames(tempmatrix1)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C8vsK8")
 colnames(tempmatrix1) <- new_column_names
 
-tempmatrix2 <- topTags(C8vsN8_Test, p.value = 0.05,23614)$table
+tempmatrix2 <- topTags(C8vsN8_Test, p.value = 0.05,23617)$table
 tempmatrix2 <- cbind(geneID = rownames(tempmatrix2), tempmatrix2)
 # Change column names
 new_column_names <- colnames(tempmatrix2)
@@ -272,14 +272,14 @@ if (!dir.exists("PW_DE_tables")) {
 # Control 24 (C24) vs Kenya 24 (K24)
 C24vsK24 <- makeContrasts(C24-K24, levels=design_matrix)
 C24vsK24_Test <- glmQLFTest(fit, contrast=C24vsK24)
-topTags(C24vsK24_Test,23614)-> C24vsK24_2024_11_11
+topTags(C24vsK24_Test,23617)-> C24vsK24_2024_11_11
 write.table(C24vsK24_2024_11_11, file="PW_DE_tables/Results_C24vsK24_2024_11_11_test.tab", sep = "\t", col.names = NA)
 
 
 # Control 24 (C24) vs NMRI 24 (N24)
 C24vsN24 <- makeContrasts(C24-N24, levels=design_matrix)
 C24vsN24_Test <- glmQLFTest(fit, contrast=C24vsN24)
-topTags(C24vsN24_Test,23614)-> C24vsN24_2024_11_11
+topTags(C24vsN24_Test,23617)-> C24vsN24_2024_11_11
 write.table(C24vsN24_2024_11_11, file="PW_DE_tables/Results_C24vsN24_2024_11_11_test.tab", sep = "\t", col.names = NA)
 
 # Summary and results
@@ -310,13 +310,13 @@ dev.off()
 
 # Merge results FDR <0.1%
 
-tempmatrix1 <- topTags(C24vsK24_Test, p.value = 0.001,23614)$table
+tempmatrix1 <- topTags(C24vsK24_Test, p.value = 0.001,23617)$table
 tempmatrix1 <- cbind(geneID = rownames(tempmatrix1), tempmatrix1)
 new_column_names <- colnames(tempmatrix1)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C24vsK24")
 colnames(tempmatrix1) <- new_column_names
 
-tempmatrix3 <- topTags(C24vsN24_Test, p.value = 0.001,23614)$table
+tempmatrix3 <- topTags(C24vsN24_Test, p.value = 0.001,23617)$table
 tempmatrix3 <- cbind(geneID = rownames(tempmatrix3), tempmatrix3)
 new_column_names <- colnames(tempmatrix3)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C24vsN24")
@@ -328,13 +328,13 @@ result_C24N24K24_p0.001 <- full_join(as.data.frame(tempmatrix1), as.data.frame(t
 
 # Merge results FDR <5%
 
-tempmatrix1 <- topTags(C24vsK24_Test, p.value = 0.05,23614)$table
+tempmatrix1 <- topTags(C24vsK24_Test, p.value = 0.05,23617)$table
 tempmatrix1 <- cbind(geneID = rownames(tempmatrix1), tempmatrix1)
 new_column_names <- colnames(tempmatrix1)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C24vsK24")
 colnames(tempmatrix1) <- new_column_names
 
-tempmatrix3 <- topTags(C24vsN24_Test, p.value = 0.05,23614)$table
+tempmatrix3 <- topTags(C24vsN24_Test, p.value = 0.05,23617)$table
 tempmatrix3 <- cbind(geneID = rownames(tempmatrix3), tempmatrix3)
 new_column_names <- colnames(tempmatrix3)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C24vsN24")
@@ -361,19 +361,19 @@ if (!dir.exists("PW_DE_tables")) {
 # Control 72 (C72) vs Kenya 72 (K72)
 C72vsK72 <- makeContrasts(C72-K72, levels=design_matrix)
 C72vsK72_Test <- glmQLFTest(fit, contrast=C72vsK72)
-topTags(C72vsK72_Test,23614)-> C72vsK72_2024_11_11
+topTags(C72vsK72_Test,23617)-> C72vsK72_2024_11_11
 write.table(C72vsK72_2024_11_11, file="PW_DE_tables/Results_C72vsK72_2024_11_11_test.tab", sep = "\t", col.names = NA)
 
 # Control 72 (C72) vs Kenya 72 +ve (K72Sm)
 C72vsK72Sm <- makeContrasts(C72-K72Sm, levels=design_matrix)
 C72vsK72Sm_Test <- glmQLFTest(fit, contrast=C72vsK72Sm)
-topTags(C72vsK72Sm_Test,23614)-> C72vsK72Sm_2024_11_11
+topTags(C72vsK72Sm_Test,23617)-> C72vsK72Sm_2024_11_11
 write.table(C72vsK72Sm_2024_11_11, file="PW_DE_tables/Results_C72vsK72Sm_2024_11_11_test.tab", sep = "\t", col.names = NA)
 
 # Control 72 (C72) vs NMRI 72 (N72)
 C72vsN72 <- makeContrasts(C72-N72, levels=design_matrix)
 C72vsN72_Test <- glmQLFTest(fit, contrast=C72vsN72)
-topTags(C72vsN72_Test,23614)-> C72vsN72_2024_11_11
+topTags(C72vsN72_Test,23617)-> C72vsN72_2024_11_11
 write.table(C72vsN72_2024_11_11, file="PW_DE_tables/Results_C72vsN72_2024_11_11_test.tab", sep = "\t", col.names = NA)
 
 
@@ -411,19 +411,19 @@ dev.off()
 
 # Merge results FDR <0.1%
 
-tempmatrix1 <- topTags(C72vsK72_Test, p.value = 0.001,23614)$table
+tempmatrix1 <- topTags(C72vsK72_Test, p.value = 0.001,23617)$table
 tempmatrix1 <- cbind(geneID = rownames(tempmatrix1), tempmatrix1)
 new_column_names <- colnames(tempmatrix1)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C72vsK72")
 colnames(tempmatrix1) <- new_column_names
 
-tempmatrix2 <- topTags(C72vsN72_Test, p.value = 0.001,23614)$table
+tempmatrix2 <- topTags(C72vsN72_Test, p.value = 0.001,23617)$table
 tempmatrix2 <- cbind(geneID = rownames(tempmatrix2), tempmatrix2)
 new_column_names <- colnames(tempmatrix2)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C72vsN72")
 colnames(tempmatrix2) <- new_column_names
 
-tempmatrix3 <- topTags(C72vsK72Sm_Test, p.value = 0.001,23614)$table
+tempmatrix3 <- topTags(C72vsK72Sm_Test, p.value = 0.001,23617)$table
 tempmatrix3 <- cbind(geneID = rownames(tempmatrix3), tempmatrix3)
 new_column_names <- colnames(tempmatrix3)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C72vsK72Sm")
@@ -435,19 +435,19 @@ result_C72N72K72_p0.001 <- full_join(as.data.frame(temp_result_df), as.data.fram
 
 # Merge results FDR <5%
 
-tempmatrix1 <- topTags(C72vsK72_Test, p.value = 0.05,23614)$table
+tempmatrix1 <- topTags(C72vsK72_Test, p.value = 0.05,23617)$table
 tempmatrix1 <- cbind(geneID = rownames(tempmatrix1), tempmatrix1)
 new_column_names <- colnames(tempmatrix1)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C72vsK72")
 colnames(tempmatrix1) <- new_column_names
 
-tempmatrix2 <- topTags(C72vsN72_Test, p.value = 0.05,23614)$table
+tempmatrix2 <- topTags(C72vsN72_Test, p.value = 0.05,23617)$table
 tempmatrix2 <- cbind(geneID = rownames(tempmatrix2), tempmatrix2)
 new_column_names <- colnames(tempmatrix2)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C72vsN72")
 colnames(tempmatrix2) <- new_column_names
 
-tempmatrix3 <- topTags(C72vsK72Sm_Test, p.value = 0.05,23614)$table
+tempmatrix3 <- topTags(C72vsK72Sm_Test, p.value = 0.05,23617)$table
 tempmatrix3 <- cbind(geneID = rownames(tempmatrix3), tempmatrix3)
 new_column_names <- colnames(tempmatrix3)
 new_column_names[-1] <- paste0(new_column_names[-1], "_C72vsK72Sm")
