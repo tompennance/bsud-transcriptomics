@@ -1,0 +1,389 @@
+geneID,Category,Reason
+BSUD.1000,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.1007,Apoptosis & cell-death regulation,death domain protein
+BSUD.10090,Pathogen defense,NEMO/optineurin-family protein; identity as NEMO or optineurin unresolved; documented in sheet NFkB_pathway_evidence
+BSUD.10118,Apoptosis & cell-death regulation,"IAP family: type II BIR, E2 ubiquitin-conjugating domain; no RING"
+BSUD.10175,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.10176,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.10179,Apoptosis & cell-death regulation,IAP family: 2 x type I BIR; no RING
+BSUD.10309,Apoptosis & cell-death regulation,TNF receptor superfamily: TNFR cysteine-rich region
+BSUD.10330,Apoptosis & cell-death regulation,death domain protein
+BSUD.1040,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.10589,Pathogen defense,RIG-like receptor
+BSUD.10592,Pathogen defense,RIG-like receptor
+BSUD.10593,Pathogen defense,RIG-like receptor
+BSUD.10620,Unclassified / no diagnostic evidence,leucine-rich repeat and PKD domain protein; not a chitinase; function not assigned
+BSUD.10831,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.1086,Proteolytic enzymes,ADAM/ADAMTS-type metalloprotease: reprolysin (peptidase M12B) domain
+BSUD.10869,Pathogen defense,TNF receptor-associated factor (TRAF) family: MATH/TRAF domain
+BSUD.10871,Pathogen defense,TNF receptor-associated factor (TRAF) family: MATH/TRAF domain
+BSUD.10888,Apoptosis & cell-death regulation,CRADD-like adaptor: caspase recruitment domain (CARD) and death domain
+BSUD.10896,Apoptosis & cell-death regulation,CRADD-like adaptor: caspase recruitment domain (CARD) and death domain
+BSUD.1092,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.10944,Apoptosis & cell-death regulation,death domain protein
+BSUD.1095,Apoptosis & cell-death regulation,"IAP family: 2 x type II BIR, RING; RING in every isoform"
+BSUD.1099,Apoptosis & cell-death regulation,"IAP family: type II BIR, RING; RING in every isoform"
+BSUD.1105,Apoptosis & cell-death regulation,"IAP family: 2 x type II BIR, RING; RING in every isoform"
+BSUD.1109,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.1110,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.1119,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGFDMDWE)
+BSUD.11497,Apoptosis & cell-death regulation,BCL-2 family: Bcl-2 homology domains
+BSUD.11578,Pathogen defense,IkB/Cactus-family inhibitor of NF-kappa-B; documented in sheet NFkB_pathway_evidence
+BSUD.11679,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),C-type lectin domain or fold together with other domains; category assigned from the protein as a whole
+BSUD.11949,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.11954,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.11958,Pathogen defense,"IRAK1-binding protein 1 homolog (SIMPL domain); candidate regulator of Toll/NF-kappa-B signalling by orthology, not in sheet NFkB_pathway_evidence"
+BSUD.12001,Apoptosis & cell-death regulation,IAP family: type II BIR; no RING
+BSUD.12006,Apoptosis & cell-death regulation,"IAP family: type II BIR, RING; RING in some isoforms only"
+BSUD.12007,Apoptosis & cell-death regulation,IAP family: type II BIR; no RING
+BSUD.12031,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDLDWE)
+BSUD.12032,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDLDWE)
+BSUD.12124,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.12127,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDIDWE)
+BSUD.12267,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.12268,Unclassified / no diagnostic evidence,"C-type lectin-like, CUB and LDL receptor class A domains with no peptidase domain; function not assigned"
+BSUD.12283,Pathogen defense,ETX/MTX2 pore-forming toxin domain (InterPro IPR004991); family not resolved
+BSUD.12284,Pathogen defense,ETX/MTX2 pore-forming toxin domain (InterPro IPR004991); family not resolved
+BSUD.12335,Pathogen defense,"TEP superfamily, CD109; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.12336,Pathogen defense,"TEP superfamily, Classical TEP; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.12377,Pathogen defense,membrane C-type lectin receptor
+BSUD.12417,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.12514,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.12685,Pathogen defense,"TAB2/3, TAK1-binding protein; documented in sheet NFkB_pathway_evidence"
+BSUD.12738,Intracellular trafficking & secretion,SorCS1-like VPS10 domain sorting receptor; not a chitinase
+BSUD.12841,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),"GH18 chitinase with the catalytic motif DGINFDFE, which matches the GH18 active-site pattern (PROSITE PS01095)"
+BSUD.12884,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.12885,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.12889,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.12902,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.12909,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.13254,Pathogen defense,membrane C-type lectin receptor
+BSUD.13323,Apoptosis & cell-death regulation,beclin-1: Atg6/beclin domains with a BH3 domain
+BSUD.13385,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.13445,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.13567,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.1377,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.13857,Pathogen defense,InterPro IPR001398 MIF and IPR014347 tautomerase/MIF superfamily; reciprocal best hit to D-dopachrome decarboxylase in Lekired 2026
+BSUD.1403,Pathogen defense,NF-kappa-B-repressing factor (NKRF)-like; documented in sheet NFkB_pathway_evidence
+BSUD.1404,Pathogen defense,NF-kappa-B-repressing factor (NKRF); documented in sheet NFkB_pathway_evidence
+BSUD.1405,Transcription factors & chromatin regulation,NKRF-related transcriptional repressor (XTBD domain)
+BSUD.14057,Pathogen defense,"membrane C-type lectin receptor (sugar-binding motifs EPN, QPD and WND)"
+BSUD.14059,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.14494,Apoptosis & cell-death regulation,death domain protein
+BSUD.14599,Apoptosis & cell-death regulation,"caspase recruitment domain (CARD) protein: ZZ zinc finger, MIB/HERC2 domain and CARD"
+BSUD.14716,Cell adhesion & extracellular matrix (non-immune),thrombospondin type-1 repeat protein
+BSUD.14724,Pathogen defense,"TRAF-type zinc finger domain-containing protein 1 (TRAFD1) homolog; candidate regulator of Toll/NF-kappa-B signalling by orthology, not in sheet NFkB_pathway_evidence"
+BSUD.14824,Pathogen defense,membrane C-type lectin receptor
+BSUD.14839,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.14952,Pathogen defense,"A20 (TNFAIP3)-like deubiquitinase, negative regulator of NF-kappa-B; documented in sheet NFkB_pathway_evidence"
+BSUD.15061,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.15066,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.15159,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.15283,Apoptosis & cell-death regulation,"IAP family: type II BIR, RING; RING in every isoform"
+BSUD.15285,Apoptosis & cell-death regulation,"IAP family: type II BIR, RING; RING in every isoform"
+BSUD.15287,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.15300,Apoptosis & cell-death regulation,BCL-2 family: Bcl-2 homology domains
+BSUD.15485,Pathogen defense,"SARM1, negative regulator of TIR signalling; documented in sheet NFkB_pathway_evidence"
+BSUD.15595,Apoptosis & cell-death regulation,"apoptosis-inducing factor 1, mitochondrial: AIF C-terminal domain"
+BSUD.15744,Pathogen defense,"membrane C-type lectin receptor (sugar-binding motifs EPN, QPD and WND)"
+BSUD.15797,Apoptosis & cell-death regulation,death domain protein: leucine-rich repeats and death domain
+BSUD.16133,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.16260,Pathogen defense,membrane C-type lectin receptor (sugar-binding motif WND)
+BSUD.16270,Pathogen defense,TNF receptor-associated factor (TRAF) family: MATH/TRAF domain
+BSUD.16313,Unclassified / no diagnostic evidence,"TRAF3-interacting protein 1 (IFT54), an intraflagellar transport protein; related to TRAF signalling by name only"
+BSUD.16506,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDVDWE)
+BSUD.16781,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.16782,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.1681,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.16857,Pathogen defense,TNF receptor-associated factor (TRAF) family: RING and TRAF-type zinc fingers and MATH/TRAF domain
+BSUD.16904,Pathogen defense,ETX/MTX2 pore-forming toxin domain (InterPro IPR004991); family not resolved
+BSUD.16929,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.16933,Pathogen defense,membrane C-type lectin receptor
+BSUD.16934,Pathogen defense,membrane C-type lectin receptor
+BSUD.16935,Pathogen defense,membrane C-type lectin receptor (sugar-binding motif EPN)
+BSUD.16936,Pathogen defense,membrane C-type lectin receptor
+BSUD.16987,Unclassified / no diagnostic evidence,kelch repeat protein; it shares the name diablo with the IAP antagonist Smac/DIABLO and is unrelated to it
+BSUD.17037,Apoptosis & cell-death regulation,TNF receptor superfamily: TNFR cysteine-rich region
+BSUD.17168,Pathogen defense,the single MyD88 adaptor of the Toll pathway (death and TIR domains); documented in sheet NFkB_pathway_evidence
+BSUD.17193,Pathogen defense,RIG-like receptor
+BSUD.17194,Apoptosis & cell-death regulation,caspase recruitment domain (CARD) protein
+BSUD.17195,Apoptosis & cell-death regulation,caspase recruitment domain (CARD) protein
+BSUD.17293,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),C-type lectin domain or fold together with other domains; category assigned from the protein as a whole
+BSUD.17553,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.17558,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.17560,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.17561,Pathogen defense,C-type lectin domain or fold together with other domains; category assigned from the protein as a whole
+BSUD.17562,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.17563,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.17566,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.17567,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.17717,Pathogen defense,"TEP superfamily, Macroglobulin complement-related; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.17718,Pathogen defense,"TEP superfamily, Macroglobulin complement-related; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.17740,Apoptosis & cell-death regulation,caspase: peptidase C14 catalytic domain
+BSUD.17866,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.17924,Apoptosis & cell-death regulation,death domain protein: TIR and death domains
+BSUD.17925,Apoptosis & cell-death regulation,death domain protein: TIR and death domains
+BSUD.18116,Apoptosis & cell-death regulation,caspase recruitment domain (CARD) protein
+BSUD.18171,Pathogen defense,"IkB/Cactus-family inhibitor of NF-kappa-B, truncated gene model; documented in sheet NFkB_pathway_evidence"
+BSUD.18220,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.18239,Apoptosis & cell-death regulation,IAP family: 2 x type II BIR; no RING
+BSUD.18241,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in some isoforms only"
+BSUD.18242,Apoptosis & cell-death regulation,"IAP family: type I BIR, 4 x type II BIR, RING; RING in some isoforms only"
+BSUD.18243,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.18264,Pathogen defense,"TEP superfamily, Classical TEP; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.18286,Apoptosis & cell-death regulation,caspase activity and apoptosis inhibitor 1 (CAAP1) family
+BSUD.18308,Pathogen defense,glabralysin: ETX/MTX2 pore-forming toxin family
+BSUD.18310,Pathogen defense,glabralysin: ETX/MTX2 pore-forming toxin family
+BSUD.18487,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.18561,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.18575,Apoptosis & cell-death regulation,caspase: caspase recruitment domain (CARD) and peptidase C14 catalytic domain
+BSUD.18626,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.18812,Pathogen defense,IRAK4-like kinase of the IRAK/Pelle family; documented in sheet NFkB_pathway_evidence
+BSUD.18894,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.19209,Pathogen defense,"TNF receptor-associated factor (TRAF) family: RING and TRAF-type zinc fingers and MATH/TRAF domain; TRAF6, documented in sheet NFkB_pathway_evidence"
+BSUD.19269,Apoptosis & cell-death regulation,death domain protein
+BSUD.193,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.1935,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.19363,Pathogen defense,membrane C-type lectin receptor
+BSUD.19376,Intracellular trafficking & secretion,"receptor-associated protein (RAP), the endoplasmic-reticulum escort of LDL-receptor-family receptors; not an immune protein"
+BSUD.19432,Pathogen defense,IKK catalytic subunit; documented in sheet NFkB_pathway_evidence
+BSUD.19515,Unclassified / no diagnostic evidence,CYHR1 (ZFTRAF1) homolog with RING and TRAF-type zinc fingers and no MATH/TRAF domain; a role in NF-kappa-B signalling is not supported
+BSUD.19587,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.19637,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.19760,Pathogen defense,Toll-interacting protein (Tollip); documented in sheet NFkB_pathway_evidence
+BSUD.19821,Apoptosis & cell-death regulation,"serine protease HTRA2, mitochondrial: trypsin-like peptidase and PDZ domains"
+BSUD.20127,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.20397,Apoptosis & cell-death regulation,"IAP family: type II BIR, RING; RING in every isoform; BIR domain support partial"
+BSUD.20403,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.20484,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.20485,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.20573,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.20605,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.2063,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.20645,Apoptosis & cell-death regulation,BCL-2 family: Bcl-2 homology domains
+BSUD.20778,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDIDWE)
+BSUD.20828,Apoptosis & cell-death regulation,"endonuclease G, mitochondrial: DNA/RNA non-specific endonuclease domain"
+BSUD.20836,Apoptosis & cell-death regulation,"endonuclease G, mitochondrial: DNA/RNA non-specific endonuclease domain"
+BSUD.20837,Apoptosis & cell-death regulation,"endonuclease G, mitochondrial: DNA/RNA non-specific endonuclease domain"
+BSUD.21214,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.21215,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.21219,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.21220,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.21227,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.21232,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.21233,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.21335,Pathogen defense,InterPro IPR001398 MIF and IPR014347 tautomerase/MIF superfamily
+BSUD.21377,Signal transduction (incl. cell-surface receptors),CCK/sulfakinin signalling: the receptor
+BSUD.21382,Pathogen defense,biomphalysin family: aerolysin domain (Pfam PF01117)
+BSUD.21415,Pathogen defense,biomphalysin family: aerolysin domain (Pfam PF01117)
+BSUD.21416,Pathogen defense,biomphalysin family: aerolysin domain (Pfam PF01117)
+BSUD.21449,Pathogen defense,IkB-zeta-like nuclear inhibitor of NF-kappa-B; documented in sheet NFkB_pathway_evidence
+BSUD.21755,"Redox, detoxification & xenobiotic-metabolism enzymes","oxidation resistance protein 1 (TLDc domain), antioxidant"
+BSUD.21805,Pathogen defense,membrane C-type lectin receptor
+BSUD.21843,Apoptosis & cell-death regulation,"serine protease HTRA2, mitochondrial: trypsin-like peptidase and PDZ domains"
+BSUD.21948,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.22236,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.22366,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.22374,Unclassified / no diagnostic evidence,secreted protein with a ShKT domain only; the PANTHER tyrosinase match is not supported
+BSUD.22468,RNA processing & RNA-binding proteins,"NKAP family (Pfam NKAP and SynMuv_product), a spliceosome component; related to NF-kappa-B by name only"
+BSUD.22643,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.22660,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.22676,Apoptosis & cell-death regulation,"apoptosis-inducing factor 3-like, by reciprocal best hit in B. glabrata"
+BSUD.22777,Apoptosis & cell-death regulation,death domain protein
+BSUD.2290,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGFDMDWE)
+BSUD.22940,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.22977,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.22995,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.22996,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.22997,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.22998,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.2300,Protein turnover & ubiquitin-proteasome machinery,RING finger protein with no TRAF domain; the TRAF6-like label is not supported
+BSUD.23026,Apoptosis & cell-death regulation,IAP family: 2 x type II BIR; no RING
+BSUD.23108,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGVDLDWE)
+BSUD.23164,Pathogen defense,"TEP superfamily, Classical TEP; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.23186,Apoptosis & cell-death regulation,caspase: peptidase C14 catalytic domain
+BSUD.2319,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.23226,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.23262,Pathogen defense,membrane C-type lectin receptor
+BSUD.23299,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.2347,Membrane transport & ion homeostasis,"polycystin-1-like protein (PKD, GPS and PLAT domains, 11 transmembrane helices); not a chitinase"
+BSUD.23652,Pathogen defense,membrane C-type lectin receptor
+BSUD.23667,Cell adhesion & extracellular matrix (non-immune),somatomedin-B and thrombospondin type-1 domain protein
+BSUD.23695,Pathogen defense,TNF receptor-associated factor (TRAF) family: RING and TRAF-type zinc fingers and MATH/TRAF domain
+BSUD.23748,Apoptosis & cell-death regulation,death domain protein
+BSUD.23753,Apoptosis & cell-death regulation,death domain protein
+BSUD.23821,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.2388,Apoptosis & cell-death regulation,caspase recruitment domain (CARD) protein
+BSUD.23895,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.23899,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.24141,Apoptosis & cell-death regulation,TNF receptor superfamily: TNFR cysteine-rich region
+BSUD.24151,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDIDWE)
+BSUD.24453,Pathogen defense,InterPro IPR001398 MIF and IPR014347 tautomerase/MIF superfamily; reciprocal best hit to MIF-like protein mif-2 in Lekired 2026
+BSUD.24684,Apoptosis & cell-death regulation,"IAP family: type II BIR, RING; RING in every isoform"
+BSUD.24686,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in some isoforms only"
+BSUD.24687,Apoptosis & cell-death regulation,"IAP family: type II BIR, RING; RING in some isoforms only"
+BSUD.24688,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in some isoforms only"
+BSUD.24690,Apoptosis & cell-death regulation,IAP family: type II BIR; no RING
+BSUD.24691,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.24695,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in some isoforms only"
+BSUD.24698,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.24783,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.24821,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.24825,Pathogen defense,biomphalysin family: aerolysin domain (Pfam PF01117)
+BSUD.24826,Pathogen defense,biomphalysin family: aerolysin domain (Pfam PF01117)
+BSUD.24950,Unclassified / no diagnostic evidence,di-N-acetylchitobiase-like protein without the GH18 catalytic motif; function not assigned
+BSUD.25190,Apoptosis & cell-death regulation,caspase recruitment domain (CARD) protein: tyrosine kinase domain and CARD
+BSUD.25388,Cell adhesion & extracellular matrix (non-immune),"reciprocal best hit is protein bark beetle, a Drosophila septate junction protein; domain content is parallel beta-helix and pectin lyase fold. SRCR domains are present but are not sufficient on their own, and the gene is near the detection floor at logCPM 0.2"
+BSUD.25390,Unclassified / no diagnostic evidence,C-type lectin domain or fold together with other domains; category assigned from the protein as a whole
+BSUD.25440,Apoptosis & cell-death regulation,Smac/DIABLO domain protein
+BSUD.25490,Signal transduction (incl. cell-surface receptors),"TAK1 (MAP3K7), the kinase that activates IKK; documented in sheet NFkB_pathway_evidence"
+BSUD.25645,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.25646,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.25647,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.25658,Apoptosis & cell-death regulation,"IAP family: one divergent BIR domain, found by the profile search and not by InterProScan; no RING"
+BSUD.25659,Apoptosis & cell-death regulation,IAP family: type I BIR; no RING; BIR domain support partial
+BSUD.25677,Apoptosis & cell-death regulation,IAP family: 3 x type II BIR; no RING
+BSUD.25685,Apoptosis & cell-death regulation,"IAP family: type II BIR, RING; RING in every isoform"
+BSUD.25688,Apoptosis & cell-death regulation,"IAP family: type II BIR, RING; RING in some isoforms only"
+BSUD.25690,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.25694,Apoptosis & cell-death regulation,IAP family: 2 x type II BIR; no RING
+BSUD.25695,Apoptosis & cell-death regulation,IAP family: 2 x type II BIR; no RING
+BSUD.25840,Pathogen defense,"Rel/NF-kappa-B transcription factor, Dorsal type; documented in sheet NFkB_pathway_evidence"
+BSUD.2628,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.2673,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.2674,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.2710,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.2916,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.2998,Pathogen defense,biomphalysin family: aerolysin domain (Pfam PF01117)
+BSUD.3112,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.3343,Pathogen defense,"NF-kappa-B class I transcription factor, p105/p100 type; documented in sheet NFkB_pathway_evidence"
+BSUD.3344,Pathogen defense,"TRAF-like protein: RING and TRAF-type zinc fingers, no MATH/TRAF domain"
+BSUD.3471,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGFDMDWE)
+BSUD.3477,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.3496,Apoptosis & cell-death regulation,caspase: death effector domain and peptidase C14 catalytic domain
+BSUD.3514,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.3520,Signal transduction (incl. cell-surface receptors),CCK/sulfakinin signalling: the neuropeptide precursor
+BSUD.3564,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.3633,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDIDWE)
+BSUD.3649,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDIDWE)
+BSUD.3656,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDLDWE)
+BSUD.3662,Pathogen defense,membrane C-type lectin receptor
+BSUD.3897,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.3898,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.407,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.4089,Pathogen defense,membrane C-type lectin receptor
+BSUD.4199,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.4200,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.4201,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.4376,Pathogen defense,lectin domain: InterPro assigns a fucolectin tachylectin-4 pentraxin-1 domain and the galactose-binding-like domain superfamily alongside the EGF repeats
+BSUD.4432,Apoptosis & cell-death regulation,BCL-2 family: Bcl-2 homology domains
+BSUD.4645,Apoptosis & cell-death regulation,MAP kinase-activating death domain protein (MADD) homolog: DENN domains
+BSUD.4685,RNA processing & RNA-binding proteins,ribonuclease kappa; matches NF-kappa-B by name only
+BSUD.4776,Pathogen defense,pellino E3 ubiquitin ligase; documented in sheet NFkB_pathway_evidence
+BSUD.4825,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.4828,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.4840,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDLDWE)
+BSUD.4849,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.4850,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.4869,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),fatty acid-binding protein family (calycin fold)
+BSUD.5236,Pathogen defense,"TRAF7-like E3 ubiquitin ligase (RING and TRAF-type zinc fingers, WD40 repeats); candidate regulator of Toll/NF-kappa-B signalling by orthology, not in sheet NFkB_pathway_evidence"
+BSUD.5257,Apoptosis & cell-death regulation,"death domain protein: leucine-rich repeats, Roc-COR GTPase and death domains"
+BSUD.5274,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDLDWE)
+BSUD.5289,Pathogen defense,membrane C-type lectin receptor (sugar-binding motifs EPN and WND)
+BSUD.5329,Signal transduction (incl. cell-surface receptors),C-type lectin domain or fold together with other domains; category assigned from the protein as a whole
+BSUD.551,Pathogen defense,"TEP superfamily, Classical TEP; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.5574,Apoptosis & cell-death regulation,caspase: peptidase C14 catalytic domain
+BSUD.5803,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.5916,Cell adhesion & extracellular matrix (non-immune),C-type lectin domain within an adhesion or extracellular-matrix protein
+BSUD.5918,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.6089,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.6108,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.6109,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.6171,Pathogen defense,"TEP superfamily, Complement C3-like; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.6174,Pathogen defense,"TEP superfamily, Complement C3-like; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.6200,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.6203,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.6255,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.6264,Pathogen defense,"TEP superfamily, Complement C3-like; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.6445,Unclassified / no diagnostic evidence,NFKBIL1-like; the role of NFKBIL1 as an NF-kappa-B inhibitor is not established; documented in sheet NFkB_pathway_evidence
+BSUD.650,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.6511,Pathogen defense,"IRAK-family kinase, not the IRAK4 ortholog; documented in sheet NFkB_pathway_evidence"
+BSUD.661,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR, RING; RING in every isoform"
+BSUD.6615,Pathogen defense,"TEP superfamily, Unassigned (A2M-like candidate); thioester/alpha-2-macroglobulin domain architecture"
+BSUD.666,Apoptosis & cell-death regulation,"IAP family: 2 x type II BIR, RING; RING in every isoform"
+BSUD.667,Apoptosis & cell-death regulation,"IAP family: type I BIR, type II BIR; no RING"
+BSUD.6886,Unclassified / no diagnostic evidence,ANKRD12-like; the apparent IkB-epsilon similarity is an ankyrin repeat artefact
+BSUD.6911,Pathogen defense,"MACPF domain protein, perivitellin-2-like"
+BSUD.6967,Apoptosis & cell-death regulation,caspase: peptidase C14 catalytic domain
+BSUD.6970,Apoptosis & cell-death regulation,caspase: peptidase C14 catalytic domain
+BSUD.7122,Apoptosis & cell-death regulation,death domain protein: death and SEFIR domains
+BSUD.725,Pathogen defense,InterPro IPR019829 MIF conserved site plus IPR001398 MIF; reciprocal best hit to B. glabrata macrophage migration inhibitory factor-like in Pichon 2026 and Li 2022
+BSUD.7290,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),acyl-CoA thioesterase/BAAT family; no evidence of an immune function
+BSUD.7399,Proteolytic enzymes,C-type lectin domain or fold together with other domains; category assigned from the protein as a whole
+BSUD.76,Cell adhesion & extracellular matrix (non-immune),thrombospondin type-1 repeat protein
+BSUD.7649,Transcription factors & chromatin regulation,"NFRKB, a subunit of the INO80 chromatin-remodelling complex"
+BSUD.7710,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.7854,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDMDWE)
+BSUD.7855,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),GH18 chitinase with the catalytic motif DxxDxDxE (DGLDIDWE)
+BSUD.788,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.7917,Pathogen defense,"TEP superfamily, CD109; thioester/alpha-2-macroglobulin domain architecture"
+BSUD.8057,Pathogen defense,biomphalysin family: aerolysin domain (Pfam PF01117)
+BSUD.8061,Pathogen defense,biomphalysin family: aerolysin domain (Pfam PF01117)
+BSUD.8133,Apoptosis & cell-death regulation,"death domain protein: ankyrin repeats, ZU5, UPA and death domains"
+BSUD.8291,Unclassified / no diagnostic evidence,"chitinase-like protein (GH18 fold) without the catalytic glutamate; non-catalytic, function not assigned"
+BSUD.8733,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif EPN)
+BSUD.8740,Pathogen defense,TIR-domain protein with a MyD88-like TIR signature and no death domain
+BSUD.8743,Pathogen defense,TIR domain protein; the MyD88 assignment is not supported by the reciprocal best hit
+BSUD.8765,Pathogen defense,"membrane C-type lectin receptor (sugar-binding motifs EPN, QPD and WND)"
+BSUD.8788,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.9006,Proteolytic enzymes,ADAM/ADAMTS-type metalloprotease: reprolysin (peptidase M12B) domain
+BSUD.9199,Pathogen defense,secreted C-type lectin with a single C-type lectin domain (sugar-binding motif QPD)
+BSUD.9303,Pathogen defense,"TRAF7-like E3 ubiquitin ligase (RING and TRAF-type zinc fingers, WD40 repeats); candidate regulator of Toll/NF-kappa-B signalling by orthology, not in sheet NFkB_pathway_evidence"
+BSUD.9503,Pathogen defense,secreted C-type lectin with a single C-type lectin domain
+BSUD.965,Unclassified / no diagnostic evidence,"TRAF-like fold only (Gene3D and SUPERFAMILY), B. glabrata ortholog uncharacterized; a role in NF-kappa-B signalling is not supported"
+BSUD.9652,Protein turnover & ubiquitin-proteasome machinery,"CYLD deubiquitinase, negative regulator of NF-kappa-B; documented in sheet NFkB_pathway_evidence"
+BSUD.9698,Apoptosis & cell-death regulation,TNF ligand family: TNF domain
+BSUD.9701,Apoptosis & cell-death regulation,TNF ligand family: TNF domain
+BSUD.2648,Unclassified / no diagnostic evidence,"chitinase domain-containing protein 1-like: GH18 fold without the catalytic motif; non-catalytic, function not assigned"
+BSUD.11444,Unclassified / no diagnostic evidence,leucine-rich repeat protein without a TIR domain; not a Toll-like receptor
+BSUD.12613,Unclassified / no diagnostic evidence,leucine-rich repeat protein without a TIR domain; not a Toll-like receptor
+BSUD.8906,Unclassified / no diagnostic evidence,leucine-rich repeat protein without a TIR domain; not a Toll-like receptor
+BSUD.19126,Unclassified / no diagnostic evidence,leucine-rich repeat protein without a TIR domain; not a Toll-like receptor
+BSUD.2493,Unclassified / no diagnostic evidence,"no leucine-rich repeat, transmembrane segment or TIR signature; the PANTHER family label Toll-like receptor is not supported"
+BSUD.3363,Unclassified / no diagnostic evidence,armadillo-fold protein; the PANTHER family label BCL2-interacting mediator of cell death is not supported by any domain
+BSUD.19243,Signal transduction (incl. cell-surface receptors),"ankyrin repeat protein; no death domain found, the death domain is in the PANTHER family label only"
+BSUD.23903,Signal transduction (incl. cell-surface receptors),"ankyrin repeat protein; no death domain found, the death domain is in the PANTHER family label only"
+BSUD.4295,Signal transduction (incl. cell-surface receptors),"ankyrin repeat protein; no death domain found, the death domain is in the PANTHER family label only"
+BSUD.1572,Unclassified / no diagnostic evidence,mitochondria-eating protein domain (Pfam PF16026); function not assigned
+BSUD.23799,Unclassified / no diagnostic evidence,prune homolog 2-like protein with BNIP2 and CRAL-TRIO domains; related to BCL2 by the name of the BNIP2 domain only
+BSUD.592,RNA processing & RNA-binding proteins,"helicase with a C2H2 zinc finger; no death domain and no RIG-I C-terminal domain, the death domain is in the PANTHER family label only"
+BSUD.1879,Protein turnover & ubiquitin-proteasome machinery,E3 ubiquitin ligase LRSAM1-like (RING finger and SAM domain); placed in the PANTHER caspase-regulator family by its RING finger only
+BSUD.411,Protein turnover & ubiquitin-proteasome machinery,E3 ubiquitin ligase LRSAM1-like (RING finger and SAM domain); placed in the PANTHER caspase-regulator family by its RING finger only
+BSUD.21634,Protein turnover & ubiquitin-proteasome machinery,RING finger protein of the MIB1 type with ankyrin repeats; placed in the PANTHER caspase-regulator family by its RING finger only
+BSUD.18444,Protein turnover & ubiquitin-proteasome machinery,UBX domain protein; related to Fas by the PANTHER family label only
+BSUD.21278,Protein turnover & ubiquitin-proteasome machinery,UBX domain protein; related to Fas by the PANTHER family label only
+BSUD.2948,Protein turnover & ubiquitin-proteasome machinery,UBX domain protein; related to Fas by the PANTHER family label only
+BSUD.2452,Protein turnover & ubiquitin-proteasome machinery,FAF2 (UBXN3B)-like UBX domain protein; related to Fas by name only
+BSUD.21913,Signal transduction (incl. cell-surface receptors),regulatory-associated protein of mTOR (Raptor); the keyword matched the name of its N-terminal caspase-like domain
+BSUD.22298,Signal transduction (incl. cell-surface receptors),serine/threonine kinase of the MST3 type; the keyword matched the name of a domain that binds programmed cell death protein 10
+BSUD.1440,RNA processing & RNA-binding proteins,"RRP5 homolog with S1 RNA-binding domains, a pre-rRNA processing protein; its PANTHER family is named programmed cell death protein 11"
+BSUD.4880,Intracellular trafficking & secretion,ALIX (programmed cell death 6-interacting protein) with BRO1 and V domains; named for its binding partner
+BSUD.16206,Transcription factors & chromatin regulation,nuclear receptor coactivator 6-like; the keyword matched the name of its TRADD-N domain
+BSUD.10588,Pathogen defense,RIG-like receptor: DEAD-box helicase and RIG-I C-terminal domains
+BSUD.10590,Pathogen defense,RIG-like receptor: DEAD-box helicase and RIG-I C-terminal domains
+BSUD.10591,Pathogen defense,RIG-like receptor: DEAD-box helicase and RIG-I C-terminal domains
+BSUD.24096,Pathogen defense,RIG-like receptor: DEAD-box helicase and RIG-I C-terminal domains
+BSUD.8478,Pathogen defense,"RIG-like receptor, partial: helicase C-terminal and RIG-I C-terminal domains"
+BSUD.1746,Signal transduction (incl. cell-surface receptors),protein kinase fragment (ATP-binding region only); the PANTHER family named for IRAK also holds unrelated kinases
+BSUD.21273,Signal transduction (incl. cell-surface receptors),haspin-like kinase; the PANTHER family named for IRAK also holds unrelated kinases
+BSUD.7331,Signal transduction (incl. cell-surface receptors),haspin-like kinase; the PANTHER family named for IRAK also holds unrelated kinases
+BSUD.24516,Signal transduction (incl. cell-surface receptors),receptor tyrosine kinase of the Tie (angiopoietin receptor) family with EGF repeats; no fibrinogen-related domain
+BSUD.16323,Signal transduction (incl. cell-surface receptors),"CAPON-like adaptor with a phosphotyrosine-interaction domain; a ligand of nitric oxide synthase, not the enzyme"
+BSUD.23542,"Redox, detoxification & xenobiotic-metabolism enzymes",NADPH-cytochrome P450 reductase; its PANTHER family is named nitric oxide synthase-related
+BSUD.368,"Redox, detoxification & xenobiotic-metabolism enzymes",NADPH-dependent diflavin oxidoreductase 1; its PANTHER family is named nitric oxide synthase-related
+BSUD.2725,Core metabolic enzymes (carbohydrate/lipid/amino-acid/energy),methionine synthase reductase; its PANTHER family is named nitric oxide synthase-related
+BSUD.11807,Unclassified / no diagnostic evidence,"nitric oxide synthase-interacting protein (NOSIP); an interacting protein, not the enzyme"
+BSUD.20097,Unclassified / no diagnostic evidence,ShKT domains only; the PANTHER tyrosinase match is not supported by a tyrosinase domain
+BSUD.12137,Cell adhesion & extracellular matrix (non-immune),"mucin-like protein of threonine-, glutamate- and proline-rich repeats; no SRCR domain: the PANTHER scavenger-receptor match lies in a repeat region without cysteines"
+BSUD.10411,Pathogen defense,SUEL-type (galactose/rhamnose-binding) lectin domain; lectin
+BSUD.10121,Apoptosis & cell-death regulation,BIRC6 (BRUCE)-like: BIRC6 and ubiquitin-conjugating E2 domains; the BIR domain is on the adjacent gene model BSUD.10118
